@@ -1,0 +1,976 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0116078569822A8F4224AAAC /* Services.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD724F3A07624EC09BA36830 /* Services.swift */; };
+		038149090E27D6001FB011D1 /* Dictation.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3F52E030F7B934B3C0BBC09 /* Dictation.swift */; };
+		03BF5A0EC80AFC5A14734F3C /* PinkyApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FECF0C4AA302D3E86E91D42 /* PinkyApp.swift */; };
+		0BFD7D3980E53A9A68650951 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 8594189893E53421A75F67BC /* Localizable.xcstrings */; };
+		0E17FDE52AC74DB51C369397 /* PinkyActivityWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20D27519F345D5650CA6D037 /* PinkyActivityWidget.swift */; };
+		0EEDE622F36C034DF5C20F07 /* PairingPort.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DA76F04E081EE17282A3805 /* PairingPort.swift */; };
+		11A097C1F952B9534E3305A5 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2459168AFCC852F401C8E61B /* AppModel.swift */; };
+		125E3406246538EF0B15B575 /* Messages.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E336CCD5E4A8E8A6CE4A6A9 /* Messages.swift */; };
+		13253FBA7292B7205756FFD9 /* MemoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4684F66BED3557E785FE9000 /* MemoryView.swift */; };
+		14870B305882002D5D7BE991 /* Pairing.json in Resources */ = {isa = PBXBuildFile; fileRef = EE02933502DF02BDA473E92C /* Pairing.json */; };
+		1922AF5C1FE76A5436669530 /* Look.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8D6699ED350AA84477C54B6 /* Look.swift */; };
+		1E90A5BE722BE26AF03E7879 /* PinkyActivityLite.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 0E5EC9BD9072809ED6DF0FAE /* PinkyActivityLite.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		241CA0EBAF06C1B5477F089E /* TaskSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 554DD8D78625EE7C84D80133 /* TaskSettings.swift */; };
+		2CF1AEF12CC8230BB57F1D46 /* Strings.swift in Sources */ = {isa = PBXBuildFile; fileRef = A87E4953074A0EEF49F1F40E /* Strings.swift */; };
+		3099C27A812D8B1EDA900334 /* Model.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70D0911EDDB7EDD8CC917854 /* Model.swift */; };
+		36A4AC2A03DABDC74E48891B /* PinkyCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03A3177E029B5EE1C2CBEC3C /* PinkyCore.swift */; };
+		3B4A19B71DFC0F2D2DFDD099 /* TestHost.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9AC6416654733219ABA616F5 /* TestHost.swift */; };
+		4494C0FA5E66ABE4D613A637 /* Model.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70D0911EDDB7EDD8CC917854 /* Model.swift */; };
+		4A05986B690F78946357A1FC /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2459168AFCC852F401C8E61B /* AppModel.swift */; };
+		528FA89AE5CA97E2E99973B4 /* PhonePairing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6949D5BC486247EB153ED4D4 /* PhonePairing.swift */; };
+		52E44CF9BBFED9341B14E2C9 /* Pinky.swift in Sources */ = {isa = PBXBuildFile; fileRef = 808E88CB9A82F6E4E880BA42 /* Pinky.swift */; };
+		54DF9BD1B9CB89FBF05538E1 /* PinkyTunnel.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 2AD32D86AF60F52CDD2C96D6 /* PinkyTunnel.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		59CB204A1E3E5AAD5B004B31 /* MemoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4684F66BED3557E785FE9000 /* MemoryView.swift */; };
+		5CEB64674E722D3423CF7B1A /* TestHost.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9AC6416654733219ABA616F5 /* TestHost.swift */; };
+		621921E10221885E8751EC0D /* Dictation.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3F52E030F7B934B3C0BBC09 /* Dictation.swift */; };
+		6489DF6CD3E11B84F2345079 /* SilentAudio.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6732283A96633F24C420E557 /* SilentAudio.swift */; };
+		675587A63F9317D45490E8E3 /* Palette.swift in Sources */ = {isa = PBXBuildFile; fileRef = A14119B695CCF7721DBDCAF6 /* Palette.swift */; };
+		71C99335804F950E509FB7F7 /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 9F08952AC8EB92D0BAD56283 /* InfoPlist.xcstrings */; };
+		7294DB41CC45433E4308DBE4 /* Profile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E97B4EC0EDC9B43B015E98E /* Profile.swift */; };
+		72CEE892ED96A862B6C23B5C /* SilentAudio.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6732283A96633F24C420E557 /* SilentAudio.swift */; };
+		744BD49A2D855918290D1443 /* Keychain.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D08E126CF64DF89BB082243 /* Keychain.swift */; };
+		74B591366140FAD2BBDEAABB /* PinkyActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09F525DE653CEB5D6FBCAC97 /* PinkyActivity.swift */; };
+		758F2D77E175ABFEAC1F0C9D /* Profile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E97B4EC0EDC9B43B015E98E /* Profile.swift */; };
+		767C4BB98982FEDB6B8418F6 /* QuickStart.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8417963D07682C1EFBCD4AC2 /* QuickStart.swift */; };
+		7C758A4E366AD53DB9948D26 /* LocalDevVPN.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC746FD80706D2FAC3358137 /* LocalDevVPN.swift */; };
+		80A1350576DB41E7D5D65416 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 8594189893E53421A75F67BC /* Localizable.xcstrings */; };
+		829F7B2035C026F02AFA045A /* ModelServices.json in Resources */ = {isa = PBXBuildFile; fileRef = C8D346475A0DC3F03E53D235 /* ModelServices.json */; };
+		833A969891E4D2D36073FF05 /* Model.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70D0911EDDB7EDD8CC917854 /* Model.swift */; };
+		83FAA99650AF31B82FB2EA7E /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8A8647861D3CB0D6FE25F25 /* ContentView.swift */; };
+		851C071815B5DBB0A0EEC066 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 8594189893E53421A75F67BC /* Localizable.xcstrings */; };
+		8531E1C9CB13A9BA3402D383 /* QuickStart.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8417963D07682C1EFBCD4AC2 /* QuickStart.swift */; };
+		8581E008C4DB083CD6FF3B82 /* LocalDevVPN.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC746FD80706D2FAC3358137 /* LocalDevVPN.swift */; };
+		862046EA6D7B63B29FE5E749 /* Keychain.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D08E126CF64DF89BB082243 /* Keychain.swift */; };
+		88A409AFA6978FF7B38C1D29 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 8594189893E53421A75F67BC /* Localizable.xcstrings */; };
+		8F4FE257D80333E3D8CC977B /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 8594189893E53421A75F67BC /* Localizable.xcstrings */; };
+		8FE27B80B95ECC4EDA6784B4 /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 9F08952AC8EB92D0BAD56283 /* InfoPlist.xcstrings */; };
+		9C1A8080E71DE6CDC349A189 /* Pinky.swift in Sources */ = {isa = PBXBuildFile; fileRef = 808E88CB9A82F6E4E880BA42 /* Pinky.swift */; };
+		A40F08B2219D9CFB68284B52 /* Palette.swift in Sources */ = {isa = PBXBuildFile; fileRef = A14119B695CCF7721DBDCAF6 /* Palette.swift */; };
+		A62FF33971BBD5037E4DB14F /* Palette.swift in Sources */ = {isa = PBXBuildFile; fileRef = A14119B695CCF7721DBDCAF6 /* Palette.swift */; };
+		A87D896B82997BA25733843A /* Messages.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E336CCD5E4A8E8A6CE4A6A9 /* Messages.swift */; };
+		AC6860B7FE549B437D236570 /* Demo.swift in Sources */ = {isa = PBXBuildFile; fileRef = A311C43C3108662F6BDDAC08 /* Demo.swift */; };
+		ACD7B3ADBB0E5A21D500D331 /* PinkyActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09F525DE653CEB5D6FBCAC97 /* PinkyActivity.swift */; };
+		AD5B7552F3703AD3E1855B00 /* Palette.swift in Sources */ = {isa = PBXBuildFile; fileRef = A14119B695CCF7721DBDCAF6 /* Palette.swift */; };
+		B0E49A7C3E323F335FD74BB2 /* PinkyApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FECF0C4AA302D3E86E91D42 /* PinkyApp.swift */; };
+		B13CE872EC8B80653F468970 /* Demo.swift in Sources */ = {isa = PBXBuildFile; fileRef = A311C43C3108662F6BDDAC08 /* Demo.swift */; };
+		B3B434885F4B662FCBDEBEAC /* PinkyActivityWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20D27519F345D5650CA6D037 /* PinkyActivityWidget.swift */; };
+		B6A9F94677B0EA4AF7318253 /* PacketTunnelProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35780FD2781A3CEF1E3449B2 /* PacketTunnelProvider.swift */; };
+		BB27B9E0F290B14828403635 /* Strings.swift in Sources */ = {isa = PBXBuildFile; fileRef = A87E4953074A0EEF49F1F40E /* Strings.swift */; };
+		BD6E010B304EC885FBE6B2B8 /* PinkyActivity.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = E3FE94F5F6C8C675BB977D1C /* PinkyActivity.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		C592DCB8B324BD81464EBB0F /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8A8647861D3CB0D6FE25F25 /* ContentView.swift */; };
+		C5D4BAA73268E868BC77667A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3D76CA005F9825C16666AAE9 /* Assets.xcassets */; };
+		CD23E40CD1A2B2040309B75F /* PinkyActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09F525DE653CEB5D6FBCAC97 /* PinkyActivity.swift */; };
+		D0034E122C8887E3AC96B739 /* PinkyCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03A3177E029B5EE1C2CBEC3C /* PinkyCore.swift */; };
+		D0F8A62DF12CA2AB1B67F617 /* Pinky.swift in Sources */ = {isa = PBXBuildFile; fileRef = 808E88CB9A82F6E4E880BA42 /* Pinky.swift */; };
+		D3EA4A769B97C65551D2EEF6 /* ActivityView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D85A553F8C97D3DCD79D21B /* ActivityView.swift */; };
+		D58EED7019E3F55A02620D55 /* PairingPort.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DA76F04E081EE17282A3805 /* PairingPort.swift */; };
+		D6E422DB76D98E98830CD473 /* Pairing.json in Resources */ = {isa = PBXBuildFile; fileRef = EE02933502DF02BDA473E92C /* Pairing.json */; };
+		DA5349436ECBE17CB60F5CD0 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A02DA7A9CBB6B63CE125F656 /* SettingsView.swift */; };
+		DC9747F10F6D50C798756CB0 /* PinkyActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09F525DE653CEB5D6FBCAC97 /* PinkyActivity.swift */; };
+		E352E6883F166C00B2FFFF75 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A02DA7A9CBB6B63CE125F656 /* SettingsView.swift */; };
+		E6AB6F10EF4B0CB6E09D6669 /* ModelServices.json in Resources */ = {isa = PBXBuildFile; fileRef = C8D346475A0DC3F03E53D235 /* ModelServices.json */; };
+		E87D8073240D519C35B4F881 /* PhonePairing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6949D5BC486247EB153ED4D4 /* PhonePairing.swift */; };
+		E8F1F7AACC5EC4127FFEB804 /* Strings.swift in Sources */ = {isa = PBXBuildFile; fileRef = A87E4953074A0EEF49F1F40E /* Strings.swift */; };
+		E9A929174BCFB69479F11184 /* Pinky.swift in Sources */ = {isa = PBXBuildFile; fileRef = 808E88CB9A82F6E4E880BA42 /* Pinky.swift */; };
+		EB3C69593767589FCC246697 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3D76CA005F9825C16666AAE9 /* Assets.xcassets */; };
+		ECC701B0FFD1AA82F3B42AFC /* Pinky.swift in Sources */ = {isa = PBXBuildFile; fileRef = 808E88CB9A82F6E4E880BA42 /* Pinky.swift */; };
+		EF86FBB2D25BCDDA5ADA2BD8 /* AppShortcuts.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 93F2D8AF705AF7AE3A9ED8C0 /* AppShortcuts.xcstrings */; };
+		EFAD88D2020289B8B38E09D6 /* AppShortcuts.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 93F2D8AF705AF7AE3A9ED8C0 /* AppShortcuts.xcstrings */; };
+		F4B5A0F594DE65448871FACF /* PinkyCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03A3177E029B5EE1C2CBEC3C /* PinkyCore.swift */; };
+		F769951F2D237E48555B5B31 /* Services.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD724F3A07624EC09BA36830 /* Services.swift */; };
+		FC869BF5AC8B457C4A1EC133 /* ActivityView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D85A553F8C97D3DCD79D21B /* ActivityView.swift */; };
+		FCEF560FDFFCFD0B08A17C08 /* TaskSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 554DD8D78625EE7C84D80133 /* TaskSettings.swift */; };
+		FF5EF8BE54801CB264FA1E4A /* Look.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8D6699ED350AA84477C54B6 /* Look.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		4D39596DA60EDEA210940A97 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7EE67230F9CEB6503F12A748 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 188B81B781140FA749E9881B;
+			remoteInfo = PinkyActivityLite;
+		};
+		4D8B3614724A6278DB2DB116 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7EE67230F9CEB6503F12A748 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D80DEC1720C13B110B8C2B80;
+			remoteInfo = PinkyActivity;
+		};
+		B2DF61F9BDC268E149C5B4A8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7EE67230F9CEB6503F12A748 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 5EBDA8398FE08DD85E9764D2;
+			remoteInfo = PinkyTunnel;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		9BFF1A942569D9C3D9F4DE14 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				54DF9BD1B9CB89FBF05538E1 /* PinkyTunnel.appex in Embed Foundation Extensions */,
+				BD6E010B304EC885FBE6B2B8 /* PinkyActivity.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9D408263A5FCC2B80A8B1054 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				1E90A5BE722BE26AF03E7879 /* PinkyActivityLite.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		03A3177E029B5EE1C2CBEC3C /* PinkyCore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PinkyCore.swift; sourceTree = "<group>"; };
+		09F525DE653CEB5D6FBCAC97 /* PinkyActivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PinkyActivity.swift; sourceTree = "<group>"; };
+		0DA76F04E081EE17282A3805 /* PairingPort.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PairingPort.swift; sourceTree = "<group>"; };
+		0E5EC9BD9072809ED6DF0FAE /* PinkyActivityLite.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = PinkyActivityLite.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		20D27519F345D5650CA6D037 /* PinkyActivityWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PinkyActivityWidget.swift; sourceTree = "<group>"; };
+		2459168AFCC852F401C8E61B /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		2AD32D86AF60F52CDD2C96D6 /* PinkyTunnel.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = PinkyTunnel.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		2D08E126CF64DF89BB082243 /* Keychain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Keychain.swift; sourceTree = "<group>"; };
+		2FECF0C4AA302D3E86E91D42 /* PinkyApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PinkyApp.swift; sourceTree = "<group>"; };
+		35780FD2781A3CEF1E3449B2 /* PacketTunnelProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PacketTunnelProvider.swift; sourceTree = "<group>"; };
+		3D76CA005F9825C16666AAE9 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		3D85A553F8C97D3DCD79D21B /* ActivityView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActivityView.swift; sourceTree = "<group>"; };
+		433A75CC8B70B5A2BFAD791D /* PinkyLite.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = PinkyLite.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4684F66BED3557E785FE9000 /* MemoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoryView.swift; sourceTree = "<group>"; };
+		4C326B246EF63E767871D43E /* Pinky.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Pinky.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4E336CCD5E4A8E8A6CE4A6A9 /* Messages.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Messages.swift; sourceTree = "<group>"; };
+		554DD8D78625EE7C84D80133 /* TaskSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskSettings.swift; sourceTree = "<group>"; };
+		6732283A96633F24C420E557 /* SilentAudio.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SilentAudio.swift; sourceTree = "<group>"; };
+		6949D5BC486247EB153ED4D4 /* PhonePairing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhonePairing.swift; sourceTree = "<group>"; };
+		6E97B4EC0EDC9B43B015E98E /* Profile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Profile.swift; sourceTree = "<group>"; };
+		70D0911EDDB7EDD8CC917854 /* Model.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Model.swift; sourceTree = "<group>"; };
+		808E88CB9A82F6E4E880BA42 /* Pinky.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Pinky.swift; sourceTree = "<group>"; };
+		8417963D07682C1EFBCD4AC2 /* QuickStart.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickStart.swift; sourceTree = "<group>"; };
+		8594189893E53421A75F67BC /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		93F2D8AF705AF7AE3A9ED8C0 /* AppShortcuts.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = AppShortcuts.xcstrings; sourceTree = "<group>"; };
+		9AC6416654733219ABA616F5 /* TestHost.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TestHost.swift; sourceTree = "<group>"; };
+		9F08952AC8EB92D0BAD56283 /* InfoPlist.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = InfoPlist.xcstrings; sourceTree = "<group>"; };
+		A02DA7A9CBB6B63CE125F656 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		A14119B695CCF7721DBDCAF6 /* Palette.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Palette.swift; sourceTree = "<group>"; };
+		A311C43C3108662F6BDDAC08 /* Demo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Demo.swift; sourceTree = "<group>"; };
+		A87E4953074A0EEF49F1F40E /* Strings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Strings.swift; sourceTree = "<group>"; };
+		A8D6699ED350AA84477C54B6 /* Look.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Look.swift; sourceTree = "<group>"; };
+		AD724F3A07624EC09BA36830 /* Services.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services.swift; sourceTree = "<group>"; };
+		C8A8647861D3CB0D6FE25F25 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		C8D346475A0DC3F03E53D235 /* ModelServices.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = ModelServices.json; sourceTree = "<group>"; };
+		E3F52E030F7B934B3C0BBC09 /* Dictation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Dictation.swift; sourceTree = "<group>"; };
+		E3FE94F5F6C8C675BB977D1C /* PinkyActivity.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = PinkyActivity.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		EE02933502DF02BDA473E92C /* Pairing.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Pairing.json; sourceTree = "<group>"; };
+		FC746FD80706D2FAC3358137 /* LocalDevVPN.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalDevVPN.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		04B1B83966A98E3A25EB7A84 /* Activity */ = {
+			isa = PBXGroup;
+			children = (
+				A14119B695CCF7721DBDCAF6 /* Palette.swift */,
+				09F525DE653CEB5D6FBCAC97 /* PinkyActivity.swift */,
+				20D27519F345D5650CA6D037 /* PinkyActivityWidget.swift */,
+			);
+			path = Activity;
+			sourceTree = "<group>";
+		};
+		04F7483618A8D70C8EBB67CA /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4C326B246EF63E767871D43E /* Pinky.app */,
+				E3FE94F5F6C8C675BB977D1C /* PinkyActivity.appex */,
+				0E5EC9BD9072809ED6DF0FAE /* PinkyActivityLite.appex */,
+				433A75CC8B70B5A2BFAD791D /* PinkyLite.app */,
+				2AD32D86AF60F52CDD2C96D6 /* PinkyTunnel.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		7F295F0A6420E9CEEBC67824 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				3D85A553F8C97D3DCD79D21B /* ActivityView.swift */,
+				2459168AFCC852F401C8E61B /* AppModel.swift */,
+				93F2D8AF705AF7AE3A9ED8C0 /* AppShortcuts.xcstrings */,
+				3D76CA005F9825C16666AAE9 /* Assets.xcassets */,
+				C8A8647861D3CB0D6FE25F25 /* ContentView.swift */,
+				A311C43C3108662F6BDDAC08 /* Demo.swift */,
+				E3F52E030F7B934B3C0BBC09 /* Dictation.swift */,
+				9F08952AC8EB92D0BAD56283 /* InfoPlist.xcstrings */,
+				2D08E126CF64DF89BB082243 /* Keychain.swift */,
+				FC746FD80706D2FAC3358137 /* LocalDevVPN.swift */,
+				A8D6699ED350AA84477C54B6 /* Look.swift */,
+				4684F66BED3557E785FE9000 /* MemoryView.swift */,
+				4E336CCD5E4A8E8A6CE4A6A9 /* Messages.swift */,
+				C8D346475A0DC3F03E53D235 /* ModelServices.json */,
+				0DA76F04E081EE17282A3805 /* PairingPort.swift */,
+				6949D5BC486247EB153ED4D4 /* PhonePairing.swift */,
+				2FECF0C4AA302D3E86E91D42 /* PinkyApp.swift */,
+				6E97B4EC0EDC9B43B015E98E /* Profile.swift */,
+				8417963D07682C1EFBCD4AC2 /* QuickStart.swift */,
+				AD724F3A07624EC09BA36830 /* Services.swift */,
+				A02DA7A9CBB6B63CE125F656 /* SettingsView.swift */,
+				6732283A96633F24C420E557 /* SilentAudio.swift */,
+				554DD8D78625EE7C84D80133 /* TaskSettings.swift */,
+				9AC6416654733219ABA616F5 /* TestHost.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		C5277182DAFA22DD42A397A4 = {
+			isa = PBXGroup;
+			children = (
+				04B1B83966A98E3A25EB7A84 /* Activity */,
+				7F295F0A6420E9CEEBC67824 /* App */,
+				F3BF7AF937F344DE525F9EBB /* build */,
+				E3F2E1166739D091ECD87093 /* Shared */,
+				E98A7330400583031B036E9F /* Tunnel */,
+				04F7483618A8D70C8EBB67CA /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E3F2E1166739D091ECD87093 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				8594189893E53421A75F67BC /* Localizable.xcstrings */,
+				70D0911EDDB7EDD8CC917854 /* Model.swift */,
+				808E88CB9A82F6E4E880BA42 /* Pinky.swift */,
+				03A3177E029B5EE1C2CBEC3C /* PinkyCore.swift */,
+				A87E4953074A0EEF49F1F40E /* Strings.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		E98A7330400583031B036E9F /* Tunnel */ = {
+			isa = PBXGroup;
+			children = (
+				35780FD2781A3CEF1E3449B2 /* PacketTunnelProvider.swift */,
+			);
+			path = Tunnel;
+			sourceTree = "<group>";
+		};
+		F3BF7AF937F344DE525F9EBB /* build */ = {
+			isa = PBXGroup;
+			children = (
+				EE02933502DF02BDA473E92C /* Pairing.json */,
+			);
+			path = build;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		188B81B781140FA749E9881B /* PinkyActivityLite */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 058511CA100ADE368F087197 /* Build configuration list for PBXNativeTarget "PinkyActivityLite" */;
+			buildPhases = (
+				7AD3DFA07075FAB5E5B53A4C /* Sources */,
+				E7C90B75C3B74EDEF781493A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PinkyActivityLite;
+			packageProductDependencies = (
+			);
+			productName = PinkyActivityLite;
+			productReference = 0E5EC9BD9072809ED6DF0FAE /* PinkyActivityLite.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		5EBDA8398FE08DD85E9764D2 /* PinkyTunnel */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A25D2955B8CF095B74EB447A /* Build configuration list for PBXNativeTarget "PinkyTunnel" */;
+			buildPhases = (
+				BB7797C18632349320C98BD5 /* Sources */,
+				4FD1746B786589DAD67C0C40 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PinkyTunnel;
+			packageProductDependencies = (
+			);
+			productName = PinkyTunnel;
+			productReference = 2AD32D86AF60F52CDD2C96D6 /* PinkyTunnel.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		7C1906B900EB37292176F9CC /* Pinky */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 83DF52CC9461151A381C89B4 /* Build configuration list for PBXNativeTarget "Pinky" */;
+			buildPhases = (
+				7CA9CA484AF03EFFD9A4156F /* Sources */,
+				034818BC92A81C326B55084C /* Resources */,
+				9BFF1A942569D9C3D9F4DE14 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				EE4B73DEF7EFDDB2F22D4926 /* PBXTargetDependency */,
+				4D6046ADADBFAAA6CBE4F383 /* PBXTargetDependency */,
+			);
+			name = Pinky;
+			packageProductDependencies = (
+			);
+			productName = Pinky;
+			productReference = 4C326B246EF63E767871D43E /* Pinky.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D80DEC1720C13B110B8C2B80 /* PinkyActivity */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 21C9B6B02CFD0C80EB8B9D67 /* Build configuration list for PBXNativeTarget "PinkyActivity" */;
+			buildPhases = (
+				17CC9665D8B8735FD494CC57 /* Sources */,
+				CF857EEED6E84EE2AA21F1C4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PinkyActivity;
+			packageProductDependencies = (
+			);
+			productName = PinkyActivity;
+			productReference = E3FE94F5F6C8C675BB977D1C /* PinkyActivity.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		EC0BAD647488AA99B56E90C9 /* PinkyLite */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3CF3FF520FC2588195AED18F /* Build configuration list for PBXNativeTarget "PinkyLite" */;
+			buildPhases = (
+				35B35D98487054AB3A79A9A6 /* Sources */,
+				598449C5AFF6A6451D595560 /* Resources */,
+				9D408263A5FCC2B80A8B1054 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FA14365EE073419507820B32 /* PBXTargetDependency */,
+			);
+			name = PinkyLite;
+			packageProductDependencies = (
+			);
+			productName = PinkyLite;
+			productReference = 433A75CC8B70B5A2BFAD791D /* PinkyLite.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		7EE67230F9CEB6503F12A748 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					188B81B781140FA749E9881B = {
+						DevelopmentTeam = 492J8Q67PF;
+					};
+					5EBDA8398FE08DD85E9764D2 = {
+						DevelopmentTeam = 492J8Q67PF;
+					};
+					7C1906B900EB37292176F9CC = {
+						DevelopmentTeam = 492J8Q67PF;
+					};
+					D80DEC1720C13B110B8C2B80 = {
+						DevelopmentTeam = 492J8Q67PF;
+					};
+					EC0BAD647488AA99B56E90C9 = {
+						DevelopmentTeam = 492J8Q67PF;
+					};
+				};
+			};
+			buildConfigurationList = AB3E9EF98682AE1EDD2EAD91 /* Build configuration list for PBXProject "Pinky" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+				ja,
+				"zh-Hans",
+			);
+			mainGroup = C5277182DAFA22DD42A397A4;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 04F7483618A8D70C8EBB67CA /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7C1906B900EB37292176F9CC /* Pinky */,
+				5EBDA8398FE08DD85E9764D2 /* PinkyTunnel */,
+				D80DEC1720C13B110B8C2B80 /* PinkyActivity */,
+				EC0BAD647488AA99B56E90C9 /* PinkyLite */,
+				188B81B781140FA749E9881B /* PinkyActivityLite */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		034818BC92A81C326B55084C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EFAD88D2020289B8B38E09D6 /* AppShortcuts.xcstrings in Resources */,
+				EB3C69593767589FCC246697 /* Assets.xcassets in Resources */,
+				71C99335804F950E509FB7F7 /* InfoPlist.xcstrings in Resources */,
+				0BFD7D3980E53A9A68650951 /* Localizable.xcstrings in Resources */,
+				829F7B2035C026F02AFA045A /* ModelServices.json in Resources */,
+				14870B305882002D5D7BE991 /* Pairing.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4FD1746B786589DAD67C0C40 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8F4FE257D80333E3D8CC977B /* Localizable.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		598449C5AFF6A6451D595560 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EF86FBB2D25BCDDA5ADA2BD8 /* AppShortcuts.xcstrings in Resources */,
+				C5D4BAA73268E868BC77667A /* Assets.xcassets in Resources */,
+				8FE27B80B95ECC4EDA6784B4 /* InfoPlist.xcstrings in Resources */,
+				88A409AFA6978FF7B38C1D29 /* Localizable.xcstrings in Resources */,
+				E6AB6F10EF4B0CB6E09D6669 /* ModelServices.json in Resources */,
+				D6E422DB76D98E98830CD473 /* Pairing.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CF857EEED6E84EE2AA21F1C4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				851C071815B5DBB0A0EEC066 /* Localizable.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E7C90B75C3B74EDEF781493A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				80A1350576DB41E7D5D65416 /* Localizable.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		17CC9665D8B8735FD494CC57 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				675587A63F9317D45490E8E3 /* Palette.swift in Sources */,
+				52E44CF9BBFED9341B14E2C9 /* Pinky.swift in Sources */,
+				DC9747F10F6D50C798756CB0 /* PinkyActivity.swift in Sources */,
+				B3B434885F4B662FCBDEBEAC /* PinkyActivityWidget.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		35B35D98487054AB3A79A9A6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D3EA4A769B97C65551D2EEF6 /* ActivityView.swift in Sources */,
+				4A05986B690F78946357A1FC /* AppModel.swift in Sources */,
+				83FAA99650AF31B82FB2EA7E /* ContentView.swift in Sources */,
+				B13CE872EC8B80653F468970 /* Demo.swift in Sources */,
+				621921E10221885E8751EC0D /* Dictation.swift in Sources */,
+				744BD49A2D855918290D1443 /* Keychain.swift in Sources */,
+				8581E008C4DB083CD6FF3B82 /* LocalDevVPN.swift in Sources */,
+				1922AF5C1FE76A5436669530 /* Look.swift in Sources */,
+				59CB204A1E3E5AAD5B004B31 /* MemoryView.swift in Sources */,
+				A87D896B82997BA25733843A /* Messages.swift in Sources */,
+				3099C27A812D8B1EDA900334 /* Model.swift in Sources */,
+				0EEDE622F36C034DF5C20F07 /* PairingPort.swift in Sources */,
+				A62FF33971BBD5037E4DB14F /* Palette.swift in Sources */,
+				E87D8073240D519C35B4F881 /* PhonePairing.swift in Sources */,
+				9C1A8080E71DE6CDC349A189 /* Pinky.swift in Sources */,
+				CD23E40CD1A2B2040309B75F /* PinkyActivity.swift in Sources */,
+				03BF5A0EC80AFC5A14734F3C /* PinkyApp.swift in Sources */,
+				D0034E122C8887E3AC96B739 /* PinkyCore.swift in Sources */,
+				7294DB41CC45433E4308DBE4 /* Profile.swift in Sources */,
+				8531E1C9CB13A9BA3402D383 /* QuickStart.swift in Sources */,
+				F769951F2D237E48555B5B31 /* Services.swift in Sources */,
+				DA5349436ECBE17CB60F5CD0 /* SettingsView.swift in Sources */,
+				72CEE892ED96A862B6C23B5C /* SilentAudio.swift in Sources */,
+				E8F1F7AACC5EC4127FFEB804 /* Strings.swift in Sources */,
+				241CA0EBAF06C1B5477F089E /* TaskSettings.swift in Sources */,
+				5CEB64674E722D3423CF7B1A /* TestHost.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7AD3DFA07075FAB5E5B53A4C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A40F08B2219D9CFB68284B52 /* Palette.swift in Sources */,
+				ECC701B0FFD1AA82F3B42AFC /* Pinky.swift in Sources */,
+				ACD7B3ADBB0E5A21D500D331 /* PinkyActivity.swift in Sources */,
+				0E17FDE52AC74DB51C369397 /* PinkyActivityWidget.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7CA9CA484AF03EFFD9A4156F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FC869BF5AC8B457C4A1EC133 /* ActivityView.swift in Sources */,
+				11A097C1F952B9534E3305A5 /* AppModel.swift in Sources */,
+				C592DCB8B324BD81464EBB0F /* ContentView.swift in Sources */,
+				AC6860B7FE549B437D236570 /* Demo.swift in Sources */,
+				038149090E27D6001FB011D1 /* Dictation.swift in Sources */,
+				862046EA6D7B63B29FE5E749 /* Keychain.swift in Sources */,
+				7C758A4E366AD53DB9948D26 /* LocalDevVPN.swift in Sources */,
+				FF5EF8BE54801CB264FA1E4A /* Look.swift in Sources */,
+				13253FBA7292B7205756FFD9 /* MemoryView.swift in Sources */,
+				125E3406246538EF0B15B575 /* Messages.swift in Sources */,
+				833A969891E4D2D36073FF05 /* Model.swift in Sources */,
+				D58EED7019E3F55A02620D55 /* PairingPort.swift in Sources */,
+				AD5B7552F3703AD3E1855B00 /* Palette.swift in Sources */,
+				528FA89AE5CA97E2E99973B4 /* PhonePairing.swift in Sources */,
+				D0F8A62DF12CA2AB1B67F617 /* Pinky.swift in Sources */,
+				74B591366140FAD2BBDEAABB /* PinkyActivity.swift in Sources */,
+				B0E49A7C3E323F335FD74BB2 /* PinkyApp.swift in Sources */,
+				F4B5A0F594DE65448871FACF /* PinkyCore.swift in Sources */,
+				758F2D77E175ABFEAC1F0C9D /* Profile.swift in Sources */,
+				767C4BB98982FEDB6B8418F6 /* QuickStart.swift in Sources */,
+				0116078569822A8F4224AAAC /* Services.swift in Sources */,
+				E352E6883F166C00B2FFFF75 /* SettingsView.swift in Sources */,
+				6489DF6CD3E11B84F2345079 /* SilentAudio.swift in Sources */,
+				BB27B9E0F290B14828403635 /* Strings.swift in Sources */,
+				FCEF560FDFFCFD0B08A17C08 /* TaskSettings.swift in Sources */,
+				3B4A19B71DFC0F2D2DFDD099 /* TestHost.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BB7797C18632349320C98BD5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4494C0FA5E66ABE4D613A637 /* Model.swift in Sources */,
+				B6A9F94677B0EA4AF7318253 /* PacketTunnelProvider.swift in Sources */,
+				E9A929174BCFB69479F11184 /* Pinky.swift in Sources */,
+				36A4AC2A03DABDC74E48891B /* PinkyCore.swift in Sources */,
+				2CF1AEF12CC8230BB57F1D46 /* Strings.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		4D6046ADADBFAAA6CBE4F383 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D80DEC1720C13B110B8C2B80 /* PinkyActivity */;
+			targetProxy = 4D8B3614724A6278DB2DB116 /* PBXContainerItemProxy */;
+		};
+		EE4B73DEF7EFDDB2F22D4926 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 5EBDA8398FE08DD85E9764D2 /* PinkyTunnel */;
+			targetProxy = B2DF61F9BDC268E149C5B4A8 /* PBXContainerItemProxy */;
+		};
+		FA14365EE073419507820B32 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 188B81B781140FA749E9881B /* PinkyActivityLite */;
+			targetProxy = 4D39596DA60EDEA210940A97 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		08FADB1B049D9D51EDB28C53 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = build/gen/Pinky.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				HEADER_SEARCH_PATHS = "$(SRCROOT)/build/core";
+				INFOPLIST_FILE = "build/gen/App-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks /System/Developer/Library/Frameworks /System/Developer/usr/lib /Developer/Library/Frameworks /Developer/usr/lib";
+				LIBRARY_SEARCH_PATHS = "$(SRCROOT)/build/core";
+				OTHER_LDFLAGS = "-lpinkycore -lresolv -framework Security -framework CoreFoundation";
+				PRODUCT_BUNDLE_IDENTIFIER = "$(PINKY_BUNDLE_ID)";
+				SDKROOT = iphoneos;
+				SWIFT_OBJC_BRIDGING_HEADER = Shared/Bridging.h;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		191A4F5FDB8420D70FCEE192 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				HEADER_SEARCH_PATHS = "$(SRCROOT)/build/core";
+				INFOPLIST_FILE = "build/gen/AppLite-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks /System/Developer/Library/Frameworks /System/Developer/usr/lib /Developer/Library/Frameworks /Developer/usr/lib";
+				LIBRARY_SEARCH_PATHS = "$(SRCROOT)/build/core";
+				OTHER_LDFLAGS = "-lpinkycore -lresolv -framework Security -framework CoreFoundation";
+				PRODUCT_BUNDLE_IDENTIFIER = "$(PINKY_BUNDLE_ID).lite";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) NO_TUNNEL";
+				SWIFT_OBJC_BRIDGING_HEADER = Shared/Bridging.h;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		28364EBCFE65D9E23EB3DF1F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = "build/gen/Activity-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(PINKY_BUNDLE_ID).activity";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) WIDGET_EXTENSION";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		40C1C96C37C54896976F35D6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = build/gen/PinkyTunnel.entitlements;
+				HEADER_SEARCH_PATHS = "$(SRCROOT)/build/core";
+				INFOPLIST_FILE = "build/gen/Tunnel-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				LIBRARY_SEARCH_PATHS = "$(SRCROOT)/build/core";
+				OTHER_LDFLAGS = "-lpinkycore -lresolv -framework Security -framework CoreFoundation";
+				PRODUCT_BUNDLE_IDENTIFIER = "$(PINKY_BUNDLE_ID).tunnel";
+				SDKROOT = iphoneos;
+				SWIFT_OBJC_BRIDGING_HEADER = Shared/Bridging.h;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		5A39F3390B641739C4C218CD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = "build/gen/Activity-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(PINKY_BUNDLE_ID).activity";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) WIDGET_EXTENSION";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		60B9C0867CFEE10DA70C53B1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 492J8Q67PF;
+				ENABLE_DEBUG_DYLIB = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 2026.1218.3;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PINKY_BUNDLE_ID = cc.diygod.pinky.standalone;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		66DF425CEC1B2069A38123A6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = "build/gen/ActivityLite-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(PINKY_BUNDLE_ID).lite.activity";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) WIDGET_EXTENSION";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		7BC6E71945C1F13A0CF12FE8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 492J8Q67PF;
+				ENABLE_DEBUG_DYLIB = NO;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 2026.1218.3;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PINKY_BUNDLE_ID = cc.diygod.pinky.standalone;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		959335FE8E9C972C33ACE1D5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = "build/gen/ActivityLite-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(PINKY_BUNDLE_ID).lite.activity";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) WIDGET_EXTENSION";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B7B28E4E2ED7D3F43E000BD4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = build/gen/PinkyTunnel.entitlements;
+				HEADER_SEARCH_PATHS = "$(SRCROOT)/build/core";
+				INFOPLIST_FILE = "build/gen/Tunnel-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				LIBRARY_SEARCH_PATHS = "$(SRCROOT)/build/core";
+				OTHER_LDFLAGS = "-lpinkycore -lresolv -framework Security -framework CoreFoundation";
+				PRODUCT_BUNDLE_IDENTIFIER = "$(PINKY_BUNDLE_ID).tunnel";
+				SDKROOT = iphoneos;
+				SWIFT_OBJC_BRIDGING_HEADER = Shared/Bridging.h;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C21213B42A98CCA2F511D6F8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = build/gen/Pinky.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				HEADER_SEARCH_PATHS = "$(SRCROOT)/build/core";
+				INFOPLIST_FILE = "build/gen/App-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks /System/Developer/Library/Frameworks /System/Developer/usr/lib /Developer/Library/Frameworks /Developer/usr/lib";
+				LIBRARY_SEARCH_PATHS = "$(SRCROOT)/build/core";
+				OTHER_LDFLAGS = "-lpinkycore -lresolv -framework Security -framework CoreFoundation";
+				PRODUCT_BUNDLE_IDENTIFIER = "$(PINKY_BUNDLE_ID)";
+				SDKROOT = iphoneos;
+				SWIFT_OBJC_BRIDGING_HEADER = Shared/Bridging.h;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F291A3F6435EDB89B8AF8DB3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				HEADER_SEARCH_PATHS = "$(SRCROOT)/build/core";
+				INFOPLIST_FILE = "build/gen/AppLite-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks /System/Developer/Library/Frameworks /System/Developer/usr/lib /Developer/Library/Frameworks /Developer/usr/lib";
+				LIBRARY_SEARCH_PATHS = "$(SRCROOT)/build/core";
+				OTHER_LDFLAGS = "-lpinkycore -lresolv -framework Security -framework CoreFoundation";
+				PRODUCT_BUNDLE_IDENTIFIER = "$(PINKY_BUNDLE_ID).lite";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) NO_TUNNEL";
+				SWIFT_OBJC_BRIDGING_HEADER = Shared/Bridging.h;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		058511CA100ADE368F087197 /* Build configuration list for PBXNativeTarget "PinkyActivityLite" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				959335FE8E9C972C33ACE1D5 /* Debug */,
+				66DF425CEC1B2069A38123A6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		21C9B6B02CFD0C80EB8B9D67 /* Build configuration list for PBXNativeTarget "PinkyActivity" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				28364EBCFE65D9E23EB3DF1F /* Debug */,
+				5A39F3390B641739C4C218CD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		3CF3FF520FC2588195AED18F /* Build configuration list for PBXNativeTarget "PinkyLite" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F291A3F6435EDB89B8AF8DB3 /* Debug */,
+				191A4F5FDB8420D70FCEE192 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		83DF52CC9461151A381C89B4 /* Build configuration list for PBXNativeTarget "Pinky" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				08FADB1B049D9D51EDB28C53 /* Debug */,
+				C21213B42A98CCA2F511D6F8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A25D2955B8CF095B74EB447A /* Build configuration list for PBXNativeTarget "PinkyTunnel" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B7B28E4E2ED7D3F43E000BD4 /* Debug */,
+				40C1C96C37C54896976F35D6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		AB3E9EF98682AE1EDD2EAD91 /* Build configuration list for PBXProject "Pinky" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				60B9C0867CFEE10DA70C53B1 /* Debug */,
+				7BC6E71945C1F13A0CF12FE8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 7EE67230F9CEB6503F12A748 /* Project object */;
+}
