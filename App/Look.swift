@@ -73,22 +73,8 @@ struct PinkyMark: View {
 /// title, so the mark leads the bar above it.
 struct TitleWithMark: ViewModifier {
     func body(content: Content) -> some View {
-        if #available(iOS 26.0, *) {
-            content.toolbar {
-                ToolbarItem(placement: .largeTitle) {
-                    HStack(spacing: 10) {
-                        PinkyMark(size: 34)
-                        Text(verbatim: "Pinky").font(.largeTitle.bold())
-                    }
-                    .frame(maxWidth: .infinity, alignment: .leading)
-                    .accessibilityElement(children: .combine)
-                    .accessibilityAddTraits(.isHeader)
-                }
-            }
-        } else {
-            content.toolbar {
-                ToolbarItem(placement: .topBarLeading) { PinkyMark(size: 30) }
-            }
+        content.toolbar {
+            ToolbarItem(placement: .topBarLeading) { PinkyMark(size: 30) }
         }
     }
 }
