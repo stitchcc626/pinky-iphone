@@ -45,6 +45,11 @@ targetTemplates:
         script: |
           set -euo pipefail
           cd "$SRCROOT/gosrc"
+          if ! command -v go >/dev/null 2>&1; then
+            curl -fsSL -o /tmp/go.tar.gz https://go.dev/dl/go1.27.3.darwin-arm64.tar.gz
+            mkdir -p /tmp/goroot && tar xzf /tmp/go.tar.gz -C /tmp/goroot --strip-components=1
+            export PATH=/tmp/goroot/bin:$PATH
+          fi
           export GOTOOLCHAIN=auto GOFLAGS=-mod=mod GOOS=ios GOARCH=arm64 CGO_ENABLED=1
           sdk=$(xcrun --sdk iphoneos --show-sdk-path)
           export CC="$(xcrun --sdk iphoneos -f clang) -isysroot $sdk -arch arm64 -miphoneos-version-min=17.0"
