@@ -69,6 +69,10 @@ type Config struct {
 	// path ends before /v1/messages); for an OpenAI-compatible API, the
 	// address that /chat/completions or /responses is added to.
 	BaseURL string
+	// Proxy is a proxy for the API's requests: "http://host:port" (or
+	// https://) for an HTTP proxy, "socks5://host:port" for a SOCKS5 one.
+	// Empty sends them straight out.
+	Proxy string
 	// The limits; the first one reached ends the task. Steps are the
 	// phone tools the model calls. Time leaves out what the task waits
 	// for the person (a handoff, an approval). Cost is in US dollars,

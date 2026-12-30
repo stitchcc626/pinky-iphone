@@ -287,7 +287,8 @@ type StartRequest struct {
 	Provider string  `json:"provider"`
 	Model    string  `json:"model"`
 	BaseURL  string  `json:"base_url"`
-	Key      string  `json:"key"` // kept in memory until the task ends
+	Proxy    string  `json:"proxy,omitempty"` // HTTP(S) or SOCKS5 proxy for the API
+	Key      string  `json:"key"`             // kept in memory until the task ends
 	MaxSteps int     `json:"max_steps"`
 	MaxMin   int     `json:"max_minutes"`
 	MaxCost  float64 `json:"max_cost"`
@@ -320,7 +321,7 @@ func (r StartRequest) extra() pilot.Extra {
 
 // Config is the task's pilot.Config.
 func (r StartRequest) Config() pilot.Config {
-	return pilot.Config{Service: r.Service, Provider: r.Provider, Model: r.Model, BaseURL: r.BaseURL, MaxSteps: r.MaxSteps,
+	return pilot.Config{Service: r.Service, Provider: r.Provider, Model: r.Model, BaseURL: r.BaseURL, Proxy: r.Proxy, MaxSteps: r.MaxSteps,
 		MaxTime: time.Duration(r.MaxMin) * time.Minute, MaxCost: r.MaxCost, NoMemory: r.NoMemory}
 }
 

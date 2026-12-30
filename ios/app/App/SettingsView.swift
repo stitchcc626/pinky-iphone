@@ -21,6 +21,8 @@ struct SettingsView: View {
     @State private var typingModel = false
     /// The address set for the service (empty follows its own), as typed.
     @State private var address = ""
+    /// The model proxy as typed: HTTP(S) or SOCKS5, empty for none.
+    @State private var proxy = ""
     @State private var check: Check?
 
     /// The last check: of which model, and how it went (nil while it runs).
@@ -55,6 +57,7 @@ struct SettingsView: View {
                         saveKey(check: false)
                         saveModelText(check: false)
                         saveAddress(check: false)
+                        saveProxy()
                         dismiss()
                     }
                 }
@@ -130,6 +133,15 @@ struct SettingsView: View {
             if !TaskSettings.urlOK(address) {
                 Text("Enter an address that starts with https:// or http://.").font(.footnote).foregroundStyle(.red)
             }
+            LabeledContent("Model proxy") {
+                TextField("None", text: $proxy)
+                    .multilineTextAlignment(.trailing)
+                    .autocorrectionDisabled().textInputAutocapitalization(.never).keyboardType(.URL)
+                    .onSubmit { saveProxy() }
+            }
+            if !TaskSettings.proxyOK(proxy) {
+                Text("Enter a proxy that starts with http://, https:// or socks5:// and has a port.").font(.footnote).foregroundStyle(.red)
+            }
         } header: {
             Text("AI model")
         } footer: {
@@ -142,6 +154,7 @@ struct SettingsView: View {
                 }
                 Text(modelDesc(s))
                 Text(addressDesc(s))
+                Text("Model proxy sends the model's requests through an HTTP(S) or SOCKS5 proxy, such as http://192.168.1.5:7890 or socks5://127.0.0.1:1080. Leave it empty to send them straight out.")
             }
         }
     }
@@ -432,6 +445,12 @@ struct SettingsView: View {
         TaskSettings.setURL(s, address)
         address = TaskSettings.savedURL(s)
         if check && address != before { runCheck() }
+    }
+
+    private func saveProxy() {
+        guard TaskSettings.proxyOK(proxy) else { return }
+        TaskSettings.setProxy(proxy)
+        proxy = TaskSettings.proxy
     }
 }
 

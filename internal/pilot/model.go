@@ -78,6 +78,7 @@ type model interface {
 // OpenAI-compatible services and models use the Responses API, and learns
 // of more (newOpenAIModel); nil is none.
 func newModel(cfg Config, key string, hc *http.Client, system string, tools []tool, apis *APIs) (model, error) {
+	hc = ProxyClient(hc, cfg.Proxy)
 	if cfg.Provider == OpenAI {
 		return newOpenAIModel(cfg, key, hc, system, tools, apis), nil
 	}

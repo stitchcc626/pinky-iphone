@@ -86,6 +86,7 @@ func check(ctx context.Context, cfg Config, key string, hc *http.Client, apis *A
 	start := time.Now()
 	cfg = cfg.Normalize()
 	key = strings.TrimSpace(key)
+	hc = ProxyClient(hc, cfg.Proxy)
 	done := func(r CheckResult) CheckResult {
 		r.OK = r.Problem == ""
 		r.Millis = time.Since(start).Milliseconds()

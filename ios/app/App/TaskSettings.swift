@@ -133,7 +133,9 @@ enum TaskSettings {
     /// (standalone.StartRequest), without the key.
     static var request: [String: Any] {
         let s = service
-        return ["service": s.id, "provider": s.api, "model": model, "base_url": baseURL, "no_memory": !useMemory]
+        var r: [String: Any] = ["service": s.id, "provider": s.api, "model": model, "base_url": baseURL, "no_memory": !useMemory]
+        if !proxy.isEmpty { r["proxy"] = proxy }
+        return r
     }
 
     // MARK: What the task box says
@@ -176,6 +178,39 @@ enum TaskSettings {
     static func urlOK(_ v: String) -> Bool {
         let u = cleanURL(v)
         return u.isEmpty || u.hasPrefix("https://") || u.hasPrefix("http://")
+    }
+
+    // MARK: Model proxy
+
+    /// The proxy the model's requests go through: an HTTP proxy such as
+    /// "http://192.168.1.5:7890" or a SOCKS5 one such as
+    /// "socks5://127.0.0.1:1080". Empty sends them straight out.
+    static var proxy: String {
+        if let p = launch["proxy"] as? String { return cleanProxy(p) }
+        return cleanProxy(d.string(forKey: "proxy") ?? "")
+    }
+
+    static func setProxy(_ v: String) {
+        d.set(cleanProxy(v), forKey: "proxy")
+    }
+
+    /// A proxy without spaces around it or a slash at its end.
+    static func cleanProxy(_ v: String) -> String {
+        var u = v.trimmingCharacters(in: .whitespacesAndNewlines)
+        while u.hasSuffix("/") { u.removeLast() }
+        return u
+    }
+
+    /// Whether a proxy may be saved: empty for none, else an HTTP(S) or
+    /// SOCKS5 proxy with a host and a port.
+    static func proxyOK(_ v: String) -> Bool {
+        let u = cleanProxy(v)
+        if u.isEmpty { return true }
+        for scheme in ["http://", "https://", "socks5://", "socks5h://"] where u.hasPrefix(scheme) {
+            let rest = u.dropFirst(scheme.count)
+            return rest.contains(":") && !rest.hasPrefix(":")
+        }
+        return false
     }
 
     /// Whether tasks read the notes and suggest new ones (MemoryView).

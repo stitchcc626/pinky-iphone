@@ -75,7 +75,7 @@ struct TitleWithMark: ViewModifier {
     func body(content: Content) -> some View {
         if #available(iOS 26.0, *) {
             content.toolbar {
-                ToolbarItem(placement: .largeTitle) {
+                ToolbarItem(placement: .topBarLeading) {
                     HStack(spacing: 10) {
                         PinkyMark(size: 34)
                         Text(verbatim: "Pinky").font(.largeTitle.bold())
